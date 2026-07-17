@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-cream: #f9f5ef;
+	--color-green-dark: #10230f;
+	--color-orange-primary: #ff5702;
+	--color-orange-secondary: #fd7601;
+	--color-badge-bg: rgba(221, 255, 219, 0.3);
+	--color-badge-border: rgba(16, 35, 15, 0.38);
+	--font-heading: 'Roboto', sans-serif;
+	--font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+	body {
+		font-family: var(--font-body);
+		background-color: var(--color-cream);
+		color: var(--color-green-dark);
+	}
+}
